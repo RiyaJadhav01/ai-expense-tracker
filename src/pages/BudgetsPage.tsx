@@ -1,4 +1,5 @@
 import { useState, useMemo, useEffect } from 'react'
+import { EXPENSE_CATEGORIES } from '@/types/expense'
 import { useAuth } from '@/hooks/useAuth'
 import { useExpenses } from '@/hooks/useExpenses'
 import { useBudgets } from '@/hooks/useBudgets'
@@ -12,7 +13,7 @@ export interface Expense {
   date: string;
 }
 
-const CATEGORIES = ['Food', 'Entertainment', 'Shopping', 'Bills', 'Other']
+const CATEGORIES = [...EXPENSE_CATEGORIES]
 
 export function BudgetsPage() {
   const { user } = useAuth()

@@ -1,7 +1,8 @@
 import { useState } from 'react'
 import { format } from 'date-fns'
 import { Sparkles } from 'lucide-react'
-import { EXPENSE_CATEGORIES, type Expense, type ExpenseFormData } from '@/types/expense'
+import { EXPENSE_CATEGORIES } from '@/types/expense'
+import type { Expense, ExpenseFormData, ExpenseCategory } from '@/types/expense'
 import { categorizeExpense } from '@/lib/categorize'
 
 
@@ -35,9 +36,6 @@ const CATEGORY_KEYWORDS: Record<string, string[]> = {
   Entertainment: [
     'movie', 'movies', 'cinema', 'theatre', 'pvr', 'inox', 'bookmyshow', 'concert', 'event', 'club', 'pub',
     'party', 'bar', 'beer', 'drinks', 'bowling', 'gaming'
-  ],
-  Medical: [
-    'doctor', 'hospital', 'clinic', 'medicine', 'medicines', 'pharmacy', 'tablet', 'checkup', 'test', 'lab'
   ]
 };
 
@@ -133,7 +131,7 @@ export function ExpenseForm({ initialData, onSubmit, onCancel }: ExpenseFormProp
     }
 
     // Automatically change the selector to the right category match
-    setCategory(matchedCategory as "Food" | "Transport" | "Shopping" | "Entertainment" | "Bills" | "Healthcare" | "Travel" | "Education" | "Other");
+    setCategory(matchedCategory as ExpenseCategory)
   }}
   className="block w-full rounded-xl border border-slate-200 px-4 py-2.5 ..."
 />

@@ -4,8 +4,6 @@ export const EXPENSE_CATEGORIES = [
   'Shopping',
   'Entertainment',
   'Bills',
-  'Healthcare',
-  'Travel',
   'Education',
   'Other',
 ] as const

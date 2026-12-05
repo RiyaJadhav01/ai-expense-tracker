@@ -33,12 +33,12 @@ function fallbackCategorize(description: string): ExpenseCategory {
 
   const rules: Array<[ExpenseCategory, string[]]> = [
     ['Food', ['food', 'restaurant', 'grocery', 'coffee', 'lunch', 'dinner', 'uber eats', 'doordash']],
-    ['Transport', ['uber', 'lyft', 'gas', 'fuel', 'parking', 'metro', 'bus', 'train', 'taxi']],
+    ['Transport', ['uber', 'lift', 'gas', 'fuel', 'parking', 'metro', 'bus', 'train', 'taxi']],
     ['Shopping', ['amazon', 'store', 'clothes', 'shopping', 'mall', 'target', 'walmart']],
     ['Entertainment', ['netflix', 'spotify', 'movie', 'game', 'concert', 'theater']],
     ['Bills', ['rent', 'electric', 'water', 'internet', 'phone', 'insurance', 'utility']],
-    ['Healthcare', ['doctor', 'pharmacy', 'hospital', 'medical', 'dental', 'health']],
-    ['Travel', ['flight', 'hotel', 'airbnb', 'vacation', 'airline']],
+    ['Bills', ['doctor', 'pharmacy', 'hospital', 'medical', 'dental', 'health']],
+['Transport', ['flight', 'hotel', 'airbnb', 'vacation', 'airline']],
     ['Education', ['course', 'book', 'tuition', 'school', 'udemy', 'coursera']],
   ]
 
